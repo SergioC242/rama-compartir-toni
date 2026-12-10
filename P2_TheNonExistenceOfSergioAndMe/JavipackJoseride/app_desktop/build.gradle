@@ -1,0 +1,19 @@
+plugins {
+    id 'java-library'
+}
+java {
+    sourceCompatibility JavaVersion.VERSION_11
+    targetCompatibility JavaVersion.VERSION_11
+}
+
+sourceSets {
+    main {
+        resources.srcDirs = [project(':game_javipackjoseride').file('src/main/resources')]
+    }
+}
+
+dependencies {
+    implementation project(':engine')
+    implementation project(':engine_desktop')
+    implementation project(':game_javipackjoseride')
+}

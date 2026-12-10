@@ -1,0 +1,12 @@
+plugins {
+    id 'java-library'
+}
+java {
+    sourceCompatibility JavaVersion.VERSION_11
+    targetCompatibility JavaVersion.VERSION_11
+}
+dependencies {
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.23.0'
+    implementation project(':engine')
+    implementation libs.annotations
+}
